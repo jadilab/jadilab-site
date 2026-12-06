@@ -13,7 +13,10 @@
 <body>
   <header class="site-header">
     <h1 class="logo"><a href="index.html">Jadi Lab</a></h1>
-    <nav class="site-nav" aria-label="Main">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html" class="active" aria-current="page">Home</a>
       <a href="people.html">People</a>
       <a href="publications.html">Publications</a>
@@ -31,28 +34,34 @@
     <p class="mission">Brain function emerges from many neural populations, each performing its own computations and exchanging information with the others. We combine theory, network models, artificial agents and analysis of large-scale recordings to understand these interactions, and how they shape perception, attention and social decisions.</p>
     <h2 class="section-title home-research">Research</h2>
     <section class="tiles">
-      <a class="tile" href="publications.html">
+      <article class="tile">
+        <img src="images/themes/theory.svg" alt="" width="320" height="180">
+        <h3>Mechanisms of neural computation</h3>
+        <p>How dendrites, synapses and excitation–inhibition balance shape neural dynamics, from oscillations and traveling waves to their disruption in psychiatric disorders.</p>
+      </article>
+      <article class="tile">
         <img src="images/themes/info-flow.svg" alt="" width="320" height="180">
-        <h3>Information flow in the cortex</h3>
+        <h3>Information flow</h3>
         <p>How information moves between neural populations, how attention and brain state reshape it, and the statistical tools, such as dynamic Bayesian networks, that measure it.</p>
-      </a>
-      <a class="tile" href="publications.html">
+      </article>
+      <article class="tile">
         <img src="images/themes/visual.svg" alt="" width="320" height="180">
-        <h3>Modeling visual phenomena</h3>
+        <h3>Visual perception</h3>
         <p>Laminar network models of visual perception, from the mechanisms of saccadic suppression to predictive remapping of visual cortex around eye movements.</p>
-      </a>
-      <a class="tile" href="publications.html">
+      </article>
+      <article class="tile">
         <img src="images/themes/social.svg" alt="" width="320" height="180">
         <h3>Social cognition</h3>
         <p>Neural and behavioral computations in cooperation, competition and social dilemmas, studied through neural population recordings and computational models of interacting agents.</p>
-      </a>
-      <a class="tile" href="publications.html">
-        <img src="images/themes/theory.svg" alt="" width="320" height="180">
-        <h3>Theory of cortical computation</h3>
-        <p>Models of dendritic integration, inhibition-stabilized networks, cortical oscillations and traveling waves, in health and disease.</p>
-      </a>
+      </article>
     </section>
   </main>
+  <script>
+    document.querySelector('.menu-toggle').addEventListener('click', function () {
+      var open = document.getElementById('site-nav').classList.toggle('open');
+      this.setAttribute('aria-expanded', open);
+    });
+  </script>
   <footer class="site-footer">© 2026 by Jadi Lab. All rights reserved.</footer>
 </body>
 </html>

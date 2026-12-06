@@ -13,7 +13,10 @@
 <body>
   <header class="site-header">
     <h1 class="logo"><a href="index.html">Jadi Lab</a></h1>
-    <nav class="site-nav" aria-label="Main">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="people.html" class="active" aria-current="page">People</a>
       <a href="publications.html">Publications</a>
@@ -30,29 +33,9 @@
         <p>Associate Professor,<br>Psychiatry &amp; Neuroscience<br>Wu Tsai Institute</p>
       </article>
       <article class="person">
-        <img src="images/people/alec-sheffield.jpg" alt="Alec Sheffield" width="153" height="163" loading="lazy">
-        <h3>Alec Sheffield</h3>
-        <p>Graduate Student<br>Interdisciplinary Neuroscience Graduate Program</p>
-      </article>
-      <article class="person">
-        <img src="images/people/xize-xu.jpg" alt="Xize Xu" width="153" height="163" loading="lazy">
-        <h3>Xize Xu</h3>
-        <p>Kavli Postdoctoral Fellow</p>
-      </article>
-      <article class="person">
-        <img src="images/people/lihao-yan.jpg" alt="Lihao Yan" width="153" height="163" loading="lazy">
-        <h3>Lihao Yan</h3>
-        <p>Graduate Student<br>Department of Physics</p>
-      </article>
-      <article class="person">
         <img src="images/people/weikang-shi.jpg" alt="Weikang Shi" width="153" height="163" loading="lazy">
         <h3>Weikang Shi</h3>
         <p>WuTsai Postdoctoral Fellow</p>
-      </article>
-      <article class="person">
-        <img src="images/people/yuxuan-xue.jpg" alt="Yuxuan Xue" width="153" height="163" loading="lazy">
-        <h3>Yuxuan Xue</h3>
-        <p>Graduate Student<br>Department of Electrical Engineering</p>
       </article>
       <article class="person">
         <img src="images/people/luke-shaw.jpg" alt="Luke Shaw" width="153" height="163" loading="lazy">
@@ -60,9 +43,29 @@
         <p>Postdoctoral Fellow</p>
       </article>
       <article class="person">
+        <img src="images/people/lihao-yan.jpg" alt="Lihao Yan" width="153" height="163" loading="lazy">
+        <h3>Lihao Yan</h3>
+        <p>Graduate Student<br>Department of Physics</p>
+      </article>
+      <article class="person">
+        <img src="images/people/yuxuan-xue.jpg" alt="Yuxuan Xue" width="153" height="163" loading="lazy">
+        <h3>Yuxuan Xue</h3>
+        <p>Graduate Student<br>Department of Electrical Engineering</p>
+      </article>
+      <article class="person">
         <img src="images/people/jing-yuan.jpg" alt="Jing Yuan" width="153" height="163" loading="lazy">
         <h3>Jing Yuan</h3>
         <p>Graduate Student<br>Interdisciplinary Neuroscience Graduate Program</p>
+      </article>
+      <article class="person">
+        <img src="images/people/jinnie-sun.jpg" alt="Jinnie Sun" width="153" height="163" loading="lazy">
+        <h3>Jinnie Sun</h3>
+        <p>Masters Student<br>Computational Biology &amp; Biomedical Informatics</p>
+      </article>
+      <article class="person">
+        <img src="images/people/xize-xu.jpg" alt="Xize Xu" width="153" height="163" loading="lazy">
+        <h3>Xize Xu</h3>
+        <p>Kavli Postdoctoral Fellow</p>
       </article>
       <article class="person">
         <img src="images/people/zian-zhao.jpg" alt="Zian Zhao" width="153" height="163" loading="lazy">
@@ -72,6 +75,11 @@
     </section>
     <h2 class="section-title">Alumni</h2>
     <section class="people-grid">
+      <article class="person">
+        <img src="images/people/alec-sheffield.jpg" alt="Alec Sheffield" width="153" height="163" loading="lazy">
+        <h3>Alec Sheffield</h3>
+        <p>Graduate Student<br>Interdisciplinary Neuroscience Graduate Program</p>
+      </article>
       <article class="person">
         <img src="images/people/placeholder.jpg" alt="Hyong Kim" width="153" height="163" loading="lazy">
         <h3>Hyong Kim</h3>
@@ -113,6 +121,12 @@
       </article>
     </section>
   </main>
+  <script>
+    document.querySelector('.menu-toggle').addEventListener('click', function () {
+      var open = document.getElementById('site-nav').classList.toggle('open');
+      this.setAttribute('aria-expanded', open);
+    });
+  </script>
   <footer class="site-footer">© 2026 by Jadi Lab. All rights reserved.</footer>
 </body>
 </html>
