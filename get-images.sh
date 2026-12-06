@@ -1,0 +1,30 @@
+#!/bin/bash
+# Downloads the site images from the old Wix site into ./images
+# Run once from this folder:  bash get-images.sh
+set -e
+cd "$(dirname "$0")"
+mkdir -p images/people images/fun
+curl -fsSL "https://static.wixstatic.com/media/52471d_4491c8019c17426ab83e9d035c30366d~mv2.png/v1/crop/x_18,y_0,w_726,h_1034/fill/w_658,h_938,al_c,q_90/szentagothai-1975.png" -o "images/szentagothai-1975.png" && echo "ok  images/szentagothai-1975.png"
+curl -fsSL "https://static.wixstatic.com/media/ef5f300dd23549a99b7b913b47bc0a47.jpg/v1/crop/x_0,y_1662,w_3840,h_4098/fill/w_306,h_326,al_c,q_85/placeholder.jpg" -o "images/people/placeholder.jpg" && echo "ok  images/people/placeholder.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_3940751987fc4c82b5b1b1318ea61964~mv2.jpeg/v1/crop/x_0,y_221,w_1648,h_1755/fill/w_306,h_326,al_c,q_85/monika-jadi.jpg" -o "images/people/monika-jadi.jpg" && echo "ok  images/people/monika-jadi.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_4024f3cb1ab84be89c6156c90ffeed79~mv2.jpg/v1/crop/x_56,y_2,w_1882,h_1998/fill/w_306,h_326,al_c,q_85/alec-sheffield.jpg" -o "images/people/alec-sheffield.jpg" && echo "ok  images/people/alec-sheffield.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_aeb61dde0763429880097206c49a85fb~mv2.jpg/v1/crop/x_59,y_15,w_683,h_732/fill/w_306,h_326,al_c,q_85/xize-xu.jpg" -o "images/people/xize-xu.jpg" && echo "ok  images/people/xize-xu.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_6cb6b44fb2584d5fb58e396560613020~mv2.jpg/v1/crop/x_23,y_0,w_1522,h_1622/fill/w_306,h_326,al_c,q_85/lihao-yan.jpg" -o "images/people/lihao-yan.jpg" && echo "ok  images/people/lihao-yan.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_ab620aa02f354b36bb936c0696b96802~mv2.jpg/v1/crop/x_0,y_3,w_264,h_281/fill/w_306,h_326,al_c,q_85/weikang-shi.jpg" -o "images/people/weikang-shi.jpg" && echo "ok  images/people/weikang-shi.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_73ed7156196240299bb0e9d84841ff88~mv2.jpg/v1/crop/x_0,y_788,w_3008,h_3212/fill/w_306,h_326,al_c,q_85/yuxuan-xue.jpg" -o "images/people/yuxuan-xue.jpg" && echo "ok  images/people/yuxuan-xue.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_10840bfadb684fcaa92e1d4351784bbd~mv2.jpg/v1/crop/x_43,y_106,w_1575,h_1698/fill/w_306,h_326,al_c,q_85/luke-shaw.jpg" -o "images/people/luke-shaw.jpg" && echo "ok  images/people/luke-shaw.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_5c2a51db12744b28bdd1949e45a83aed~mv2.jpg/v1/crop/x_623,y_941,w_780,h_842/fill/w_306,h_326,al_c,q_85/jing-yuan.jpg" -o "images/people/jing-yuan.jpg" && echo "ok  images/people/jing-yuan.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_bd177126c8af4f859fb80fd594e65240~mv2.png/v1/crop/x_0,y_43,w_413,h_440/fill/w_306,h_326,al_c,q_85/zian-zhao.jpg" -o "images/people/zian-zhao.jpg" && echo "ok  images/people/zian-zhao.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_3df8bc37fb434de3b04474c2c6e8a831~mv2.jpg/v1/crop/x_0,y_0,w_240,h_303/fill/w_306,h_326,al_c,q_85/calvin-fang.jpg" -o "images/people/calvin-fang.jpg" && echo "ok  images/people/calvin-fang.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_e7a48aea03074f008e51bbd7730b04f5~mv2_d_1920_2415_s_2.jpg/v1/crop/x_163,y_220,w_1571,h_1685/fill/w_306,h_326,al_c,q_85/xiang-wang.jpg" -o "images/people/xiang-wang.jpg" && echo "ok  images/people/xiang-wang.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_27b77dac66da46c3bb5fc1b469a9813d~mv2_d_1466_1425_s_2.jpg/v1/crop/x_61,y_0,w_1248,h_1329/fill/w_306,h_326,al_c,q_85/anirban-das.jpg" -o "images/people/anirban-das.jpg" && echo "ok  images/people/anirban-das.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_403378bb609d4f718c0b80ec0829c9ca~mv2.jpeg/v1/crop/x_0,y_1307,w_3024,h_2717/fill/w_772,h_694,al_c,q_85/fun-1.jpg" -o "images/fun/fun-1.jpg" && echo "ok  images/fun/fun-1.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_3b152cfb2e4f4088ad8612996186e750~mv2.jpg/v1/crop/x_0,y_321,w_3024,h_3163/fill/w_696,h_694,al_c,q_85/fun-2.jpg" -o "images/fun/fun-2.jpg" && echo "ok  images/fun/fun-2.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_8d973d246517452dbed764e94f3697e3~mv2.jpg/v1/fill/w_1200,h_900,al_c,q_85/fun-3.jpg" -o "images/fun/fun-3.jpg" && echo "ok  images/fun/fun-3.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_31f5835642474371944542825fa3338a~mv2.jpg/v1/fill/w_822,h_662,al_c,q_85/fun-4.jpg" -o "images/fun/fun-4.jpg" && echo "ok  images/fun/fun-4.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_601b30eb7bc34e51b99a19ae684f7990~mv2.jpg/v1/crop/x_20,y_250,w_1294,h_947/fill/w_822,h_608,al_c,q_85/fun-5.jpg" -o "images/fun/fun-5.jpg" && echo "ok  images/fun/fun-5.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_e834e7f6f9294268b595942213f28823~mv2.jpg/v1/crop/x_156,y_207,w_1704,h_1255/fill/w_822,h_636,al_c,q_85/fun-6.jpg" -o "images/fun/fun-6.jpg" && echo "ok  images/fun/fun-6.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_d3594f9f540f49e7abeecdc3601f3b85~mv2.jpg/v1/crop/x_1134,y_767,w_2245,h_1569/fill/w_838,h_662,al_c,q_85/fun-7.jpg" -o "images/fun/fun-7.jpg" && echo "ok  images/fun/fun-7.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_885a6f4e35be44e6a2ee8ea4dfc23973~mv2.jpg/v1/crop/x_541,y_603,w_2943,h_2125/fill/w_838,h_608,al_c,q_85/fun-8.jpg" -o "images/fun/fun-8.jpg" && echo "ok  images/fun/fun-8.jpg"
+curl -fsSL "https://static.wixstatic.com/media/52471d_9d874f7acb2b48709f585585a9c572ee~mv2.jpeg/v1/crop/x_244,y_163,w_3788,h_2861/fill/w_838,h_632,al_c,q_85/fun-9.jpg" -o "images/fun/fun-9.jpg" && echo "ok  images/fun/fun-9.jpg"
+echo "Done: all images downloaded."
