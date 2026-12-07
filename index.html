@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="style.css?v=2026-12-06n">
+  <link rel="stylesheet" href="style.css?v=2026-12-06w">
 </head>
 <body>
   <header class="site-header">
@@ -21,6 +21,7 @@
       <a href="index.html" class="active" aria-current="page">Home</a>
       <a href="people.html">People</a>
       <a href="publications.html">Publications</a>
+      <a href="news.html">News</a>
       <a href="funding.html">Funding</a>
       <a href="fun.html">Fun</a>
     </nav>
@@ -61,6 +62,12 @@
     document.querySelector('.menu-toggle').addEventListener('click', function () {
       var open = document.getElementById('site-nav').classList.toggle('open');
       this.setAttribute('aria-expanded', open);
+    });
+    // Discourage saving lab photos: no right-click menu or dragging on photos
+    document.querySelectorAll('.gallery img, .person img').forEach(function (img) {
+      img.setAttribute('draggable', 'false');
+      img.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      img.addEventListener('dragstart', function (e) { e.preventDefault(); });
     });
   </script>
   <footer class="site-footer">© 2026 by Jadi Lab. All rights reserved.</footer>

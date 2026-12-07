@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="style.css?v=2026-12-06n">
+  <link rel="stylesheet" href="style.css?v=2026-12-06w">
 </head>
 <body>
   <header class="site-header">
@@ -21,6 +21,7 @@
       <a href="index.html">Home</a>
       <a href="people.html" class="active" aria-current="page">People</a>
       <a href="publications.html">Publications</a>
+      <a href="news.html">News</a>
       <a href="funding.html">Funding</a>
       <a href="fun.html">Fun</a>
     </nav>
@@ -31,12 +32,12 @@
       <article class="person">
         <a href="mailto:monika.jadi@yale.edu" title="Email Monika Jadi"><img src="images/people/monika-jadi.jpg" alt="Monika Jadi" width="153" height="163" loading="lazy"></a>
         <h3>Monika Jadi</h3>
-        <p>Associate Professor,<br>Psychiatry &amp; Neuroscience<br>Wu Tsai Institute</p>
+        <p>Associate Professor,<br>Psychiatry &amp; Neuroscience<br>Wu Tsai Institute, Yale University</p>
       </article>
       <article class="person">
-        <img src="images/people/weikang-shi.jpg" alt="Weikang Shi" width="153" height="163" loading="lazy">
-        <h3>Weikang Shi</h3>
-        <p>WuTsai Postdoctoral Fellow</p>
+        <img src="images/people/xize-xu.jpg" alt="Xize Xu" width="153" height="163" loading="lazy">
+        <h3>Xize Xu</h3>
+        <p>Kavli Postdoctoral Fellow</p>
       </article>
       <article class="person">
         <img src="images/people/luke-shaw.jpg" alt="Luke Shaw" width="153" height="163" loading="lazy">
@@ -44,29 +45,29 @@
         <p>Postdoctoral Fellow</p>
       </article>
       <article class="person">
-        <img src="images/people/lihao-yan.jpg" alt="Lihao Yan" width="153" height="163" loading="lazy">
-        <h3>Lihao Yan</h3>
-        <p>Graduate Student<br>Department of Physics</p>
-      </article>
-      <article class="person">
-        <img src="images/people/yuxuan-xue.jpg" alt="Yuxuan Xue" width="153" height="163" loading="lazy">
-        <h3>Yuxuan Xue</h3>
-        <p>Graduate Student<br>Department of Electrical Engineering</p>
+        <img src="images/people/weikang-shi.jpg" alt="Weikang Shi" width="153" height="163" loading="lazy">
+        <h3>Weikang Shi</h3>
+        <p>Wu Tsai Postdoctoral Fellow</p>
       </article>
       <article class="person">
         <img src="images/people/jing-yuan.jpg" alt="Jing Yuan" width="153" height="163" loading="lazy">
         <h3>Jing Yuan</h3>
-        <p>Graduate Student<br>Interdisciplinary Neuroscience Graduate Program</p>
+        <p>Graduate Student<br>Interdepartmental Neuroscience Program</p>
+      </article>
+      <article class="person">
+        <img src="images/people/yuxuan-xue.jpg" alt="Yuxuan Xue" width="153" height="163" loading="lazy">
+        <h3>Yuxuan Xue</h3>
+        <p>Graduate Student<br>Electrical Engineering</p>
+      </article>
+      <article class="person">
+        <img src="images/people/lihao-yan.jpg" alt="Lihao Yan" width="153" height="163" loading="lazy">
+        <h3>Lihao Yan</h3>
+        <p>Graduate Student<br>Physics</p>
       </article>
       <article class="person">
         <img src="images/people/jinnie-sun.jpg" alt="Jinnie Sun" width="153" height="163" loading="lazy">
         <h3>Jinnie Sun</h3>
         <p>Masters Student<br>Computational Biology &amp; Biomedical Informatics</p>
-      </article>
-      <article class="person">
-        <img src="images/people/xize-xu.jpg" alt="Xize Xu" width="153" height="163" loading="lazy">
-        <h3>Xize Xu</h3>
-        <p>Kavli Postdoctoral Fellow</p>
       </article>
       <article class="person">
         <img src="images/people/zian-zhao.jpg" alt="Zian Zhao" width="153" height="163" loading="lazy">
@@ -89,7 +90,7 @@
       <article class="person">
         <img src="images/people/placeholder.jpg" alt="Feng Xing" width="153" height="163" loading="lazy">
         <h3>Feng Xing</h3>
-        <p>Rotation Student,<br>Interdisciplinary Neuroscience Graduate Program</p>
+        <p>Rotation Student,<br>Interdepartmental Neuroscience Program</p>
       </article>
       <article class="person">
         <img src="images/people/placeholder.jpg" alt="Kailong Peng" width="153" height="163" loading="lazy">
@@ -99,7 +100,7 @@
       <article class="person">
         <img src="images/people/calvin-fang.jpg" alt="Calvin Fang" width="153" height="163" loading="lazy">
         <h3>Calvin Fang</h3>
-        <p>MD/PhD Rotation Student,<br>Yale Medical School</p>
+        <p>MD/PhD Rotation Student<br>Resident @ University of Washington</p>
       </article>
       <article class="person">
         <img src="images/people/placeholder.jpg" alt="Yuki Soga" width="153" height="163" loading="lazy">
@@ -109,7 +110,7 @@
       <article class="person">
         <img src="images/people/xiang-wang.jpg" alt="Xiang Wang" width="153" height="163" loading="lazy">
         <h3>Xiang Wang</h3>
-        <p>Graduate Student<br>Principal Engineer @ Advanced Computing and Storage Laboratory, Shenzhen, China</p>
+        <p>Graduate Student<br>Principal Engineer @ ACS Laboratory, Shenzhen, China</p>
       </article>
       <article class="person">
         <img src="images/people/anirban-das.jpg" alt="Anirban Das" width="153" height="163" loading="lazy">
@@ -122,6 +123,12 @@
     document.querySelector('.menu-toggle').addEventListener('click', function () {
       var open = document.getElementById('site-nav').classList.toggle('open');
       this.setAttribute('aria-expanded', open);
+    });
+    // Discourage saving lab photos: no right-click menu or dragging on photos
+    document.querySelectorAll('.gallery img, .person img').forEach(function (img) {
+      img.setAttribute('draggable', 'false');
+      img.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      img.addEventListener('dragstart', function (e) { e.preventDefault(); });
     });
   </script>
   <footer class="site-footer">© 2026 by Jadi Lab. All rights reserved.</footer>

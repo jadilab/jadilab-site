@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>News | JadiLab</title>
+  <meta name="description" content="Jadi Lab, Yale University: computational neuroscience of cortical circuits.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css?v=2026-12-06w">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo"><a href="index.html"><img class="logo-mark" src="images/logo.svg" alt="" width="50" height="50"><span class="logo-text">Jadi Lab</span></a></h1>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="people.html">People</a>
+      <a href="publications.html">Publications</a>
+      <a href="news.html" class="active" aria-current="page">News</a>
+      <a href="funding.html">Funding</a>
+      <a href="fun.html">Fun</a>
+    </nav>
+  </header>
+  <main>
+    <section class="news">
+      <h2 class="section-title">In the news</h2>
+      <ul>
+      <li>
+        <p class="news-meta">June 24, 2026 · The Transmitter</p>
+        <a class="news-title" href="https://www.thetransmitter.org/decision-making/cooperating-marmosets-extend-decision-making-model-of-the-brain/" target="_blank" rel="noopener">Cooperating marmosets extend decision-making model of the brain</a>
+        <p class="news-sum">The brain's evidence-accumulation machinery, long studied in perceptual choices, also drives the decision of when to cooperate with a partner.</p>
+      </li>
+      <li>
+        <p class="news-meta">May 27, 2026 · Yale News</p>
+        <a class="news-title" href="https://news.yale.edu/2026/05/27/monkey-see-monkey-do-study-sheds-light-cooperative-decision-making" target="_blank" rel="noopener">Monkey see, monkey do: Study sheds light on cooperative decision-making</a>
+        <p class="news-sum">Marmosets watch their partner and build up evidence before acting together. Study led by Weikang Shi with the Chang and Nandy labs.</p>
+      </li>
+      <li>
+        <p class="news-meta">September 3, 2025 · Yale School of Medicine</p>
+        <a class="news-title" href="https://medicine.yale.edu/news-article/a-new-paradigm-for-understanding-social-cognition/" target="_blank" rel="noopener">A new paradigm for understanding social cognition</a>
+        <p class="news-sum">An automated cooperation task and computational models reveal the flexible strategies marmoset pairs use to work together.</p>
+      </li>
+      <li>
+        <p class="news-meta">October 22, 2024 · Yale News</p>
+        <a class="news-title" href="https://news.yale.edu/2024/10/22/visual-clutter-alters-information-flow-brain" target="_blank" rel="noopener">‘Visual clutter’ alters information flow in the brain</a>
+        <p class="news-sum">Where clutter sits in the visual field changes how efficiently information flows between the layers of primary visual cortex.</p>
+      </li>
+      <li>
+        <p class="news-meta">September 21, 2023 · Yale News</p>
+        <a class="news-title" href="https://news.yale.edu/2023/09/21/insights-outcomes-darting-eyes-faculty-honors-and-overgeneralization" target="_blank" rel="noopener">Insights &amp; Outcomes: Darting eyes, faculty honors, and overgeneralization</a>
+        <p class="news-sum">How layer-specific circuits in visual cortex dampen sensitivity during rapid eye movements, so the world doesn't blur.</p>
+      </li>
+      <li>
+        <p class="news-meta">April 17, 2023 · Yale School of Medicine</p>
+        <a class="news-title" href="https://medicine.yale.edu/news-article/orchard-and-xu-honored-with-2023-kavli-postdoctoral-fellowship" target="_blank" rel="noopener">Orchard &amp; Xu honored with 2023 Kavli Postdoctoral Fellowship</a>
+        <p class="news-sum">Xize Xu receives a Kavli fellowship to study how spatial context shapes interactions between cortical layers.</p>
+      </li>
+      </ul>
+    </section>
+  </main>
+  <script>
+    document.querySelector('.menu-toggle').addEventListener('click', function () {
+      var open = document.getElementById('site-nav').classList.toggle('open');
+      this.setAttribute('aria-expanded', open);
+    });
+    // Discourage saving lab photos: no right-click menu or dragging on photos
+    document.querySelectorAll('.gallery img, .person img').forEach(function (img) {
+      img.setAttribute('draggable', 'false');
+      img.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      img.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    });
+  </script>
+  <footer class="site-footer">© 2026 by Jadi Lab. All rights reserved.</footer>
+</body>
+</html>

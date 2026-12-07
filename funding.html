@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="style.css?v=2026-12-06n">
+  <link rel="stylesheet" href="style.css?v=2026-12-06w">
 </head>
 <body>
   <header class="site-header">
@@ -21,12 +21,14 @@
       <a href="index.html">Home</a>
       <a href="people.html">People</a>
       <a href="publications.html">Publications</a>
+      <a href="news.html">News</a>
       <a href="funding.html" class="active" aria-current="page">Funding</a>
       <a href="fun.html">Fun</a>
     </nav>
   </header>
   <main>
     <section class="funding">
+      <div class="funding-list">
       <p>Our work is generously supported by:</p>
       <ul>
         <li><a href="https://www.nimh.nih.gov/" target="_blank" rel="noopener">NIH National Institute of Mental Health</a></li>
@@ -37,12 +39,26 @@
         <li><a href="https://www.kavlifoundation.org/institutes/kavli-institute-of-neuroscience" target="_blank" rel="noopener">The Kavli Foundation</a></li>
         <li><a href="https://wti.yale.edu/" target="_blank" rel="noopener">Wu Tsai Institute</a></li>
       </ul>
+      </div>
+      <div class="funder-logos" aria-label="Funder logos">
+        <a href="https://www.nih.gov/" target="_blank" rel="noopener"><img src="images/funders/nih.svg" alt="National Institutes of Health" style="height:40px"></a>
+        <a href="https://www.simonsfoundation.org/sfari/" target="_blank" rel="noopener"><img src="images/funders/simons.svg" alt="Simons Foundation" style="height:36px"></a>
+        <a href="https://www.kavlifoundation.org/" target="_blank" rel="noopener"><img src="images/funders/kavli.svg" alt="The Kavli Foundation" style="height:42px"></a>
+        <a href="https://theswartzfoundation.org/" target="_blank" rel="noopener"><img src="images/funders/swartz.png" alt="The Swartz Foundation" style="height:62px"></a>
+        <a href="https://wti.yale.edu/" target="_blank" rel="noopener"><img src="images/funders/wti.svg?v=2" alt="Wu Tsai Institute, Yale University" style="height:32px"></a>
+      </div>
     </section>
   </main>
   <script>
     document.querySelector('.menu-toggle').addEventListener('click', function () {
       var open = document.getElementById('site-nav').classList.toggle('open');
       this.setAttribute('aria-expanded', open);
+    });
+    // Discourage saving lab photos: no right-click menu or dragging on photos
+    document.querySelectorAll('.gallery img, .person img').forEach(function (img) {
+      img.setAttribute('draggable', 'false');
+      img.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+      img.addEventListener('dragstart', function (e) { e.preventDefault(); });
     });
   </script>
   <footer class="site-footer">© 2026 by Jadi Lab. All rights reserved.</footer>
