@@ -45,7 +45,13 @@ a { color: var(--link); }
   letter-spacing: 0.35em;
 }
 .logo a { text-decoration: none; color: var(--ink); display: inline-flex; align-items: center; gap: 14px; }
-.logo-mark { width: 54px; height: 54px; display: block; margin: -6px 0; }
+/* Anchored to the text baseline (same in every browser), then nudged down a fixed fraction of the text size */
+.logo-mark { width: 50px; height: 50px; display: block; transform: translateY(0.22em); }
+/* Align the mark to the capital letters themselves, so it sits the same in every browser */
+.logo-text { text-box: trim-both cap alphabetic; }
+@supports not (text-box: trim-both cap alphabetic) {
+  .logo-mark { transform: translateY(4px); }
+}
 
 .site-nav { display: flex; flex-wrap: wrap; }
 .site-nav a {
@@ -178,7 +184,7 @@ main {
 @media (max-width: 760px) {
   .site-header { flex-wrap: wrap; align-items: center; padding: 20px 20px 12px; gap: 0; }
   .logo { font-size: 24px; }
-  .logo-mark { width: 40px; height: 40px; margin: -4px 0; }
+  .logo-mark { width: 40px; height: 40px; }
   .logo a { gap: 10px; }
   .menu-toggle { display: block; margin-left: auto; }
   .site-nav { display: none; width: 100%; flex-direction: column; margin-top: 12px; }
