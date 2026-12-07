@@ -156,6 +156,7 @@ main {
   grid-auto-flow: dense;
   gap: 12px;
 }
+.gallery img.tall { object-position: 50% 30%; }
 .gallery img {
   width: 100%;
   height: 100%;
@@ -169,6 +170,7 @@ main {
 @media (min-width: 900px) {
   .gallery { grid-template-columns: repeat(3, 1fr); }
   .gallery img.big { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+  .gallery img.tall { grid-row: span 2; aspect-ratio: auto; }
 }
 
 /* ---------- Footer ---------- */
@@ -248,4 +250,29 @@ main {
   width: fit-content;
   max-width: 100%;
   margin: 0 auto;
+}
+
+/* Graphical abstracts tiled above the publication list */
+.ga-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin: 8px 0 8px;
+}
+.ga { display: block; text-decoration: none; color: inherit; }
+.ga img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1px solid #e6e6e4;
+  transition: transform .2s, box-shadow .2s;
+}
+.ga:hover img { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.ga-cap { display: block; margin-top: 6px; font-size: 13px; line-height: 1.3; color: var(--muted); text-align: center; }
+.ga:hover .ga-cap { color: var(--ink); }
+@media (max-width: 760px) {
+  .ga-grid { grid-template-columns: repeat(6, 1fr); gap: 12px; }
+  .ga { grid-column: span 2; }
+  .ga:nth-child(4) { grid-column: 2 / span 2; }
 }
