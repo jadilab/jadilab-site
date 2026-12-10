@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="style.css?v=2026-12-10b">
+  <link rel="stylesheet" href="style.css?v=2026-12-10e">
 </head>
 <body>
   <header class="site-header">
@@ -19,8 +19,8 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html">Home</a>
-      <a href="people.html">People</a>
       <a href="publications.html">Publications</a>
+      <a href="people.html">People</a>
       <a href="news.html">News</a>
       <a href="funding.html" class="active" aria-current="page">Funding</a>
       <a href="fun.html">Fun</a>
@@ -61,6 +61,12 @@
       img.addEventListener('dragstart', function (e) { e.preventDefault(); });
     });
   </script>
-  <footer class="site-footer">© 2026 by Jadi Lab. All rights reserved.</footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-affil">Department of Psychiatry, Yale School of Medicine<br>Center for Neurocomputation and Machine Intelligence, Wu Tsai Institute</div>
+      <div class="footer-copy">© 2026 by Jadi Lab. All rights reserved.</div>
+      <address class="footer-addr">100 College Street<br>New Haven, CT 06510</address>
+    </div>
+  </footer>
 </body>
 </html>

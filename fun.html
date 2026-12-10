@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-  <link rel="stylesheet" href="style.css?v=2026-12-10b">
+  <link rel="stylesheet" href="style.css?v=2026-12-10e">
 </head>
 <body>
   <header class="site-header">
@@ -19,8 +19,8 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="index.html">Home</a>
-      <a href="people.html">People</a>
       <a href="publications.html">Publications</a>
+      <a href="people.html">People</a>
       <a href="news.html">News</a>
       <a href="funding.html">Funding</a>
       <a href="fun.html" class="active" aria-current="page">Fun</a>
@@ -28,28 +28,28 @@
   </header>
   <main>
     <section class="gallery">
-      <img src="images/fun/fun-5.jpg" alt="Celebrating a finished PhD" loading="lazy">
-      <img class="big" src="images/fun/fun-30.jpg" alt="Talk at the University of Pittsburgh" loading="lazy">
-      <img src="images/fun/fun-3.jpg" alt="Group photo with the PhinisheD banner" loading="lazy">
-      <img src="images/fun/fun-22.jpg" alt="Talk at Neuroscience 2026" loading="lazy">
-      <img src="images/fun/fun-7.jpg" alt="Congratulations cake for Dr. Wang" loading="lazy">
-      <img src="images/fun/fun-29.jpg" alt="Conference talk" loading="lazy">
-      <img src="images/fun/fun-11.jpg" alt="Lab celebration at a PhD defense" loading="lazy">
-      <img class="big" src="images/fun/fun-33.jpg" alt="Poster presentation on traveling waves" loading="lazy">
-      <img src="images/fun/fun-2.jpg" alt="Lab dinner" loading="lazy">
-      <img src="images/fun/fun-13.jpg" alt="Questions after a PhD defense talk" loading="lazy">
-      <img class="tall" src="images/fun/fun-34.jpg" alt="Commencement at Woolsey Hall" loading="lazy">
-      <img src="images/fun/fun-19.jpg" alt="Poster presentation on dynamic Bayesian networks" loading="lazy">
       <img src="images/fun/fun-8.jpg" alt="Hard-hat tour of a new building" loading="lazy">
-      <img src="images/fun/fun-20.jpg" alt="Conference talk on ventral stream communication" loading="lazy">
-      <img class="big" src="images/fun/fun-10.jpg" alt="Lab group photo outside the building" loading="lazy">
-      <img src="images/fun/fun-32.jpg" alt="Poster presentation on marmoset cooperation" loading="lazy">
-      <img class="big" src="images/fun/fun-26.jpg" alt="Celebrating a PhD graduation" loading="lazy">
-      <img src="images/fun/fun-16.jpg" alt="Poster presentation at a conference" loading="lazy">
-      <img src="images/fun/fun-17.jpg" alt="Lab members striking a pose by the sea" loading="lazy">
-      <img class="tall" src="images/fun/fun-24-tall.jpg" alt="Talk at the Connecticut Mental Health Center" loading="lazy">
+      <img class="big" src="images/fun/fun-30.jpg" alt="Talk at the University of Pittsburgh" loading="lazy">
+      <img src="images/fun/fun-5.jpg" alt="Celebrating a finished PhD" loading="lazy">
+      <img class="big" src="images/fun/fun-33.jpg" alt="Poster presentation on traveling waves" loading="lazy">
       <img src="images/fun/fun-14.jpg" alt="Lab dinner" loading="lazy">
+      <img src="images/fun/fun-32.jpg" alt="Poster presentation on marmoset cooperation" loading="lazy">
+      <img class="tall" src="images/fun/fun-34.jpg" alt="Commencement at Woolsey Hall" loading="lazy">
+      <img src="images/fun/fun-13.jpg" alt="Questions after a PhD defense talk" loading="lazy">
+      <img src="images/fun/fun-7.jpg" alt="Congratulations cake for Dr. Wang" loading="lazy">
+      <img class="tall" src="images/fun/fun-24-tall.jpg" alt="Talk at the Connecticut Mental Health Center" loading="lazy">
+      <img src="images/fun/fun-11.jpg" alt="Lab celebration at a PhD defense" loading="lazy">
+      <img src="images/fun/fun-20.jpg" alt="Conference talk on ventral stream communication" loading="lazy">
+      <img src="images/fun/fun-17.jpg" alt="Lab members striking a pose by the sea" loading="lazy">
       <img src="images/fun/fun-25.jpg" alt="Poster presentation at Cosyne" loading="lazy">
+      <img src="images/fun/fun-3.jpg" alt="Group photo with the PhinisheD banner" loading="lazy">
+      <img src="images/fun/fun-16.jpg" alt="Poster presentation at a conference" loading="lazy">
+      <img class="big" src="images/fun/fun-10.jpg" alt="Lab group photo outside the building" loading="lazy">
+      <img src="images/fun/fun-29.jpg" alt="Conference talk" loading="lazy">
+      <img class="big" src="images/fun/fun-26.jpg" alt="Celebrating a PhD graduation" loading="lazy">
+      <img src="images/fun/fun-22.jpg" alt="Talk at Neuroscience 2026" loading="lazy">
+      <img src="images/fun/fun-2.jpg" alt="Lab dinner" loading="lazy">
+      <img src="images/fun/fun-19.jpg" alt="Poster presentation on dynamic Bayesian networks" loading="lazy">
     </section>
   </main>
   <script>
@@ -64,6 +64,12 @@
       img.addEventListener('dragstart', function (e) { e.preventDefault(); });
     });
   </script>
-  <footer class="site-footer">© 2026 by Jadi Lab. All rights reserved.</footer>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-affil">Department of Psychiatry, Yale School of Medicine<br>Center for Neurocomputation and Machine Intelligence, Wu Tsai Institute</div>
+      <div class="footer-copy">© 2026 by Jadi Lab. All rights reserved.</div>
+      <address class="footer-addr">100 College Street<br>New Haven, CT 06510</address>
+    </div>
+  </footer>
 </body>
 </html>
