@@ -138,8 +138,10 @@ main {
 .person .email { display: inline-block; margin-top: 6px; font-size: 14px; color: var(--muted); }
 
 /* Publications */
-.pubs ol { padding-left: 1.4em; }
-.pubs li { margin-bottom: 6px; line-height: 1.5; font-size: 17px; }
+.pubs ol { padding-left: 2.2em; }
+.pubs li { margin-bottom: 14px; line-height: 1.45; font-size: 17px; padding-left: 0.3em; }
+.pubs li::marker { color: var(--muted); font-size: 15px; }
+.pubs .pub-meta { display: block; margin: 3px 0 0 1.2em; font-size: 15px; line-height: 1.45; color: #5f5e5b; }
 .pubs li a { font-weight: 400; text-decoration: none; }
 .pubs li a:hover { text-decoration: underline; }
 
